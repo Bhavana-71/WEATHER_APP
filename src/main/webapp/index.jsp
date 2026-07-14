@@ -67,7 +67,7 @@
 
 <footer>
 	<div class="footer-container">
-		<p>Developed by Darshan Bajgain @ 2024 | JAVA Servlet JSP Dynamic
+		<p>Developed by Bhavana @ 2026 | JAVA Servlet JSP Dynamic
 			Web Project</p>
 	</div>
 </footer>
